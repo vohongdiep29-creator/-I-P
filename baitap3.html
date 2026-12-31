@@ -1,9 +1,37 @@
 <!DOCTYPE html>
 <html>
-    <head></head>
+    <head><style>
+    .khung-4-anh {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 2 cột bằng nhau */
+      gap: 12px; /* Khoảng cách giữa các ảnh */
+      max-width: 600px;
+      margin: 0 auto; /* Căn giữa khung */
+    }
+
+    .o-anh {
+      aspect-ratio: 1 / 1; /* Ép khung vuông */
+      overflow: hidden;
+      border: 2px solid #ddd; /* Viền khung */
+      border-radius: 8px;
+    }
+
+    .o-anh img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Cắt vừa khung, không méo ảnh */
+      display: block;
+    }
+  </style></head>
     <body>
-        <H1>Đôi lời tự sự bản thân</H1>
-        Học, trau dồi kiến thức mới có cơ hội thay đổi hoàn thiện bản thân.
+        
+       <h1>Danh sách ảnh</h1> 
+        <div class="khung-4-anh">
+    <div class="o-anh"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzBfJGV3n1xjSZkTT55jIWtO97JgSPpcFmRdlRJslQow&s=10" alt=""></div>
+    <div class="o-anh"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTypxkxFD7qFs4U65dmUktxkK376q7mjFt7tKAf2rjPAw&s=10" alt=""></div>
+    <div class="o-anh"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsCQDlosVLB4GRRhZsGsMTrLaO-cKeO_49SOYUNOOgpg&s=10" alt=""></div>
+    <div class="o-anh"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCD1t8cmS8z48dNIneH4c5Bmrc0QcvJ7XHC9t_4oPTQ&s=10" alt=""></div>
+  </div>
 
     </body>
 </html>
